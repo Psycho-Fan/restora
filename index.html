@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+
+<html lang="pl">
+<head>
+<meta charset="utf-8"/>
+<meta name="referrer" content="origin"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Restora — Restauracja Premium</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,500&amp;family=Jost:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+
+<style>
+.footer__social{
+    display:flex;
+    align-items:center;
+    gap:14px;
+}
+.footer__social .social-icon{
+    width:40px;
+    height:40px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+.footer__social .social-icon svg{
+    width:20px;
+    height:20px;
+    display:block;
+}
+</style>
+
+</head>
+<body>
+<!-- HEADER -->
+<header class="header" id="header">
+<div class="container header__inner">
+<a class="logo" href="#start">Restora</a>
+<nav class="nav" id="nav">
+<ul class="nav__list">
+<li><a class="nav__link" href="#start">Start</a></li>
+<li><a class="nav__link" href="#o-nas">O nas</a></li>
+<li><a class="nav__link" href="#menu">Menu</a></li>
+<li><a class="nav__link" href="#opinie">Opinie</a></li>
+<li><a class="nav__link" href="#blog">Blog</a></li>
+<li><a class="nav__link" href="#rezerwacja">Rezerwacja</a></li>
+</ul>
+</nav>
+<div class="header__actions">
+<a class="btn btn--gold header__cta" href="#rezerwacja">Zarezerwuj stolik</a>
+<button aria-expanded="false" aria-label="Otwórz menu" class="burger" id="burger">
+<span></span>
+<span></span>
+<span></span>
+</button>
+</div>
+</div>
+</header>
+<!-- HERO -->
+<section class="hero" id="start">
+<div class="hero__bg placeholder"><img alt="Eleganckie wnętrze restauracji z nakrytymi stolikami" class="site-image" decoding="async" loading="eager" src="./assets/hero.jpg"/>
+
+</div>
+<div class="hero__overlay"></div>
+<div class="container hero__content">
+<span class="eyebrow eyebrow--light">Restauracja premium</span>
+<h1 class="hero__title">Tam, gdzie smak spotyka<br/>niezapomniane doświadczenie</h1>
+<div aria-hidden="true" class="divider divider--light">
+<span class="divider__line"></span>
+<span class="divider__diamond"></span>
+<span class="divider__line"></span>
+</div>
+<p class="hero__desc">Autorskie dania, sezonowe składniki i elegancka atmosfera stworzona z myślą o wyjątkowych spotkaniach.</p>
+<div class="hero__actions">
+<a class="btn btn--outline-light" href="#menu">Zobacz menu</a>
+<a class="btn btn--gold" href="#rezerwacja">Zarezerwuj stolik</a>
+</div>
+</div>
+</section>
+<!-- KATEGORIE -->
+<section class="categories">
+<div class="container">
+<div class="categories__grid">
+<article class="category-card">
+<div class="category-card__img placeholder"><img alt="Eleganckie danie główne podane na talerzu" class="site-image" decoding="async" loading="lazy" src="./assets/category-main.jpg"/>
+
+</div>
+<h3 class="category-card__title">Dania główne</h3>
+<p class="category-card__desc">Sezonowe składniki, autorskie receptury i wyrazisty smak w każdym talerzu.</p>
+</article>
+<article class="category-card">
+<div class="category-card__img placeholder"><img alt="Deser premium z owocami" class="site-image" decoding="async" loading="lazy" src="./assets/category-desserts.jpg"/>
+
+</div>
+<h3 class="category-card__title">Desery</h3>
+<p class="category-card__desc">Delikatne, eleganckie słodkości tworzone z pasją przez naszych cukierników.</p>
+</article>
+<article class="category-card">
+<div class="category-card__img placeholder"><img alt="Kawa i napoje w restauracji" class="site-image" decoding="async" loading="lazy" src="./assets/category-drinks.jpg"/>
+
+</div>
+<h3 class="category-card__title">Napoje</h3>
+<p class="category-card__desc">Starannie skomponowane kawy, koktajle i lemoniady dopełniające każdy posiłek.</p>
+</article>
+</div>
+</div>
+</section>
+<!-- O NAS -->
+<section class="about" id="o-nas">
+<div class="container about__inner">
+<div class="about__text">
+<span class="eyebrow">O nas</span>
+<h2 class="section-title">Miejsce, w którym kuchnia spotyka gościnność</h2>
+<p class="about__desc">Od ponad dekady tworzymy miejsce, w którym dobra kuchnia łączy się z ciepłą atmosferą. Nasz zespół czerpie inspirację z lokalnych, sezonowych produktów, a każde danie powstaje z dbałością o najmniejszy szczegół. Wierzymy, że wspólny posiłek to coś więcej niż jedzenie — to czas, który warto celebrować.</p>
+<a class="btn btn--dark" href="#">Poznaj naszą historię</a>
+</div>
+<div class="about__gallery">
+<div class="about__img about__img--tall placeholder"><img alt="Szef kuchni przygotowujący danie" class="site-image" decoding="async" loading="lazy" src="./assets/about-chef.jpg"/>
+
+</div>
+<div class="about__img about__img--short placeholder"><img alt="Kameralna sala restauracyjna" class="site-image" decoding="async" loading="lazy" src="./assets/about-interior.jpg"/>
+
+</div>
+</div>
+</div>
+</section>
+<!-- SPECJALNOŚCI / ŚNIADANIA -->
+<section class="specialties">
+<div class="container">
+<span class="eyebrow eyebrow--light eyebrow--center">Nasze specjalności</span>
+<h2 class="specialties__title">Śniadania</h2>
+<div class="specialties__grid">
+<article class="dish-card">
+<div class="dish-card__img placeholder"><img alt="Tost francuski z owocami" class="site-image" decoding="async" loading="lazy" src="./assets/spec-toast.jpg"/>
+
+<span class="dish-card__price">28 zł</span>
+</div>
+<h3 class="dish-card__title">Tost francuski z owocami</h3>
+<p class="dish-card__desc">Puszysty tost francuski z sezonowymi owocami i nutą wanilii.</p>
+</article>
+<article class="dish-card">
+<div class="dish-card__img placeholder"><img alt="Jajka po benedyktyńsku na śniadanie" class="site-image" decoding="async" loading="lazy" src="./assets/spec-eggs.jpg"/>
+
+<span class="dish-card__price">32 zł</span>
+</div>
+<h3 class="dish-card__title">Jajka po benedyktyńsku</h3>
+<p class="dish-card__desc">Jajka w koszulce, sos holenderski i chrupiąca bułka na maśle.</p>
+</article>
+<article class="dish-card">
+<div class="dish-card__img placeholder"><img alt="Omlet z serem i ziołami" class="site-image" decoding="async" loading="lazy" src="./assets/spec-omlet.jpg"/>
+
+<span class="dish-card__price">26 zł</span>
+</div>
+<h3 class="dish-card__title">Omlet z serem i ziołami</h3>
+<p class="dish-card__desc">Puszysty omlet z dodatkiem ziół oraz dojrzewającego sera.</p>
+</article>
+<article class="dish-card">
+<div class="dish-card__img placeholder"><img alt="Croissant i śniadanie w restauracji" class="site-image" decoding="async" loading="lazy" src="./assets/spec-croissant.jpg"/>
+
+<span class="dish-card__price">34 zł</span>
+</div>
+<h3 class="dish-card__title">Croissant z łososiem</h3>
+<p class="dish-card__desc">Maślany croissant, wędzony łosoś i delikatny krem ze szczypiorkiem.</p>
+</article>
+<article class="dish-card">
+<div class="dish-card__img placeholder"><img alt="Granola z jogurtem i owocami" class="site-image" decoding="async" loading="lazy" src="./assets/spec-granola.jpg"/>
+
+<span class="dish-card__price">22 zł</span>
+</div>
+<h3 class="dish-card__title">Granola z jogurtem</h3>
+<p class="dish-card__desc">Domowa granola, jogurt naturalny i sezonowe owoce leśne.</p>
+</article>
+<article class="dish-card">
+<div class="dish-card__img placeholder"><img alt="Pancakes z syropem klonowym" class="site-image" decoding="async" loading="lazy" src="./assets/spec-pancakes.jpg"/>
+
+<span class="dish-card__price">27 zł</span>
+</div>
+<h3 class="dish-card__title">Pancakes z syropem klonowym</h3>
+<p class="dish-card__desc">Puszyste racuchy z syropem klonowym i świeżym masłem.</p>
+</article>
+</div>
+<div class="specialties__actions">
+<a class="btn btn--outline-light" href="#menu">Śniadania</a>
+<a class="btn btn--gold" href="#menu">Dania główne</a>
+</div>
+</div>
+</section>
+<!-- MENU GRID -->
+<section class="menu-grid" id="menu">
+<div class="container">
+<div class="menu-grid__header">
+<div>
+<span class="eyebrow">Wyjątkowe pozycje</span>
+<h2 class="section-title">Dziedzictwo smaku dopracowane przez lata</h2>
+</div>
+<a class="btn btn--dark menu-grid__cta" href="#rezerwacja">Zarezerwuj stolik</a>
+</div>
+<div class="menu-grid__list">
+<article class="menu-item">
+<div class="menu-item__img placeholder"><img alt="Stek z masłem ziołowym i warzywami" class="site-image" decoding="async" loading="lazy" src="./assets/menu-steak.jpg"/>
+
+</div>
+<h3 class="menu-item__title">Stek z masłem ziołowym</h3>
+<p class="menu-item__desc">Wołowina z grilla, masło ziołowe i sezonowe warzywa.</p>
+<div class="menu-item__footer">
+<span aria-label="Ocena 4,8 na 5" class="stars">★★★★★</span>
+<span class="menu-item__price">89 zł</span>
+</div>
+</article>
+<article class="menu-item">
+<div class="menu-item__img placeholder"><img alt="Risotto z grzybami i parmezanem" class="site-image" decoding="async" loading="lazy" src="./assets/menu-risotto.jpg"/>
+
+</div>
+<h3 class="menu-item__title">Risotto z grzybami leśnymi</h3>
+<p class="menu-item__desc">Kremowe risotto, leśne grzyby i wiórki parmezanu.</p>
+<div class="menu-item__footer">
+<span aria-label="Ocena 4,7 na 5" class="stars">★★★★★</span>
+<span class="menu-item__price">58 zł</span>
+</div>
+</article>
+<article class="menu-item">
+<div class="menu-item__img placeholder"><img alt="Tatar z polędwicy wołowej" class="site-image" decoding="async" loading="lazy" src="./assets/menu-tatar.jpg"/>
+
+</div>
+<h3 class="menu-item__title">Tatar z polędwicy wołowej</h3>
+<p class="menu-item__desc">Klasyczny tatar serwowany z grzankami i dodatkami.</p>
+<div class="menu-item__footer">
+<span aria-label="Ocena 4,9 na 5" class="stars">★★★★★</span>
+<span class="menu-item__price">64 zł</span>
+</div>
+</article>
+<article class="menu-item">
+<div class="menu-item__img placeholder"><img alt="Pierś z kaczki z sosem" class="site-image" decoding="async" loading="lazy" src="./assets/menu-duck.jpg"/>
+
+</div>
+<h3 class="menu-item__title">Pierś z kaczki w sosie wiśniowym</h3>
+<p class="menu-item__desc">Kaczka z chrupiącą skórą i aromatycznym sosem wiśniowym.</p>
+<div class="menu-item__footer">
+<span aria-label="Ocena 4,8 na 5" class="stars">★★★★★</span>
+<span class="menu-item__price">76 zł</span>
+</div>
+</article>
+<article class="menu-item">
+<div class="menu-item__img placeholder"><img alt="Tarta cytrynowa z bezą" class="site-image" decoding="async" loading="lazy" src="./assets/menu-tarta.jpg"/>
+
+</div>
+<h3 class="menu-item__title">Tarta cytrynowa</h3>
+<p class="menu-item__desc">Cytrusowy crem z chrupiącym spodem i delikatną bezą.</p>
+<div class="menu-item__footer">
+<span aria-label="Ocena 4,6 na 5" class="stars">★★★★★</span>
+<span class="menu-item__price">32 zł</span>
+</div>
+</article>
+<article class="menu-item">
+<div class="menu-item__img placeholder"><img alt="Crème brûlée z karmelizowaną skorupką" class="site-image" decoding="async" loading="lazy" src="./assets/menu-creme.jpg"/>
+
+</div>
+<h3 class="menu-item__title">Crème brûlée</h3>
+<p class="menu-item__desc">Waniliowy krem z karmelizowaną skorupką.</p>
+<div class="menu-item__footer">
+<span aria-label="Ocena 4,9 na 5" class="stars">★★★★★</span>
+<span class="menu-item__price">30 zł</span>
+</div>
+</article>
+</div>
+</div>
+</section>
+<!-- MENU LISTA -->
+<section class="menu-list">
+<div class="container">
+<span class="eyebrow eyebrow--light eyebrow--center">Menu</span>
+<h2 class="section-title section-title--light section-title--center">Klasyka smaku i nowoczesna kuchnia</h2>
+<div class="menu-list__filters" id="menuFilters">
+<button class="filter-btn filter-btn--active" data-filter="wszystko">Wszystko</button>
+<button class="filter-btn" data-filter="przystawki">Przystawki</button>
+<button class="filter-btn" data-filter="dania-glowne">Dania główne</button>
+<button class="filter-btn" data-filter="desery">Desery</button>
+<button class="filter-btn" data-filter="napoje">Napoje</button>
+</div>
+<ul class="menu-list__items" id="menuListItems">
+<li class="menu-list__item" data-category="przystawki">
+<span class="menu-list__num">01</span>
+<span class="menu-list__name">Carpaccio z buraka i kozim serem</span>
+<span class="menu-list__line"></span>
+<span class="menu-list__price">28 zł</span>
+</li>
+<li class="menu-list__item" data-category="przystawki">
+<span class="menu-list__num">02</span>
+<span class="menu-list__name">Krem z pieczonych pomidorów</span>
+<span class="menu-list__line"></span>
+<span class="menu-list__price">24 zł</span>
+</li>
+<li class="menu-list__item" data-category="dania-glowne">
+<span class="menu-list__num">03</span>
+<span class="menu-list__name">Stek z masłem ziołowym</span>
+<span class="menu-list__line"></span>
+<span class="menu-list__price">89 zł</span>
+</li>
+<li class="menu-list__item" data-category="dania-glowne">
+<span class="menu-list__num">04</span>
+<span class="menu-list__name">Tost z awokado i jajkiem</span>
+<span class="menu-list__line"></span>
+<span class="menu-list__price">38 zł</span>
+</li>
+<li class="menu-list__item" data-category="dania-glowne">
+<span class="menu-list__num">05</span>
+<span class="menu-list__name">Makaron z sosem serowym i truflą</span>
+<span class="menu-list__line"></span>
+<span class="menu-list__price">46 zł</span>
+</li>
+<li class="menu-list__item" data-category="desery">
+<span class="menu-list__num">06</span>
+<span class="menu-list__name">Francuskie tosty z miodem i orzechami</span>
+<span class="menu-list__line"></span>
+<span class="menu-list__price">32 zł</span>
+</li>
+<li class="menu-list__item" data-category="desery">
+<span class="menu-list__num">07</span>
+<span class="menu-list__name">Tarta cytrynowa z bezą</span>
+<span class="menu-list__line"></span>
+<span class="menu-list__price">30 zł</span>
+</li>
+<li class="menu-list__item" data-category="napoje">
+<span class="menu-list__num">08</span>
+<span class="menu-list__name">Lemoniada rozmarynowa</span>
+<span class="menu-list__line"></span>
+<span class="menu-list__price">18 zł</span>
+</li>
+</ul>
+</div>
+</section>
+<!-- OPINIE -->
+<section class="testimonials" id="opinie">
+<div class="container">
+<span class="eyebrow eyebrow--center">Opinie gości</span>
+<h2 class="section-title section-title--center">Historie naszych gości</h2>
+<div class="testimonials__row">
+<article class="testimonial-card">
+<span aria-label="Ocena 5 na 5" class="stars">★★★★★</span>
+<p class="testimonial-card__text">Wieczór, który zapadł nam w pamięć na długo. Obsługa uważna, dania pełne smaku, a atmosfera wnętrza idealna na specjalną okazję.</p>
+<div class="testimonial-card__author">
+<span class="avatar">AK</span>
+<span class="testimonial-card__name">Anna Kowalska</span>
+</div>
+</article>
+<article class="testimonial-card">
+<span aria-label="Ocena 5 na 5" class="stars">★★★★★</span>
+<p class="testimonial-card__text">Każde danie wyglądało jak małe dzieło sztuki, a smak w pełni potwierdzał te oczekiwania. Zdecydowanie wracamy przy najbliższej okazji.</p>
+<div class="testimonial-card__author">
+<span class="avatar">PN</span>
+<span class="testimonial-card__name">Piotr Nowak</span>
+</div>
+</article>
+<article class="testimonial-card">
+<span aria-label="Ocena 5 na 5" class="stars">★★★★★</span>
+<p class="testimonial-card__text">Eleganckie wnętrze, kameralna muzyka i bardzo profesjonalna obsługa. Czuliśmy się zaopiekowani od pierwszej do ostatniej minuty.</p>
+<div class="testimonial-card__author">
+<span class="avatar">MW</span>
+<span class="testimonial-card__name">Marta Wiśniewska</span>
+</div>
+</article>
+<article class="testimonial-card">
+<span aria-label="Ocena 5 na 5" class="stars">★★★★★</span>
+<p class="testimonial-card__text">Rezerwacja stolika online zajęła chwilę, a wieczór przerósł nasze oczekiwania. Polecam każdemu, kto szuka miejsca na wyjątkową kolację.</p>
+<div class="testimonial-card__author">
+<span class="avatar">TZ</span>
+<span class="testimonial-card__name">Tomasz Zieliński</span>
+</div>
+</article>
+</div>
+</div>
+</section>
+<!-- BLOG -->
+<section class="blog" id="blog">
+<div class="container">
+<span class="eyebrow">Z naszego bloga</span>
+<h2 class="section-title">Najnowsze artykuły</h2>
+<div class="blog__grid">
+<article class="blog-card">
+<div class="blog-card__img placeholder"><img alt="Przygotowanie śniadania w kuchni" class="site-image" decoding="async" loading="lazy" src="./assets/blog-breakfast.jpg"/>
+
+</div>
+<div class="blog-card__meta">
+<span>12.03.2026</span>
+<span class="blog-card__dot"></span>
+<span>Kuchnia</span>
+</div>
+<h3 class="blog-card__title">Jak powstaje idealne śniadanie?</h3>
+<p class="blog-card__desc">Sprawdzamy, co decyduje o tym, że poranny posiłek staje się najlepszą częścią dnia.</p>
+</article>
+<article class="blog-card">
+<div class="blog-card__img placeholder"><img alt="Sezonowe składniki w restauracyjnej kuchni" class="site-image" decoding="async" loading="lazy" src="./assets/blog-seasonal.jpg"/>
+
+</div>
+<div class="blog-card__meta">
+<span>28.02.2026</span>
+<span class="blog-card__dot"></span>
+<span>Inspiracje</span>
+</div>
+<h3 class="blog-card__title">Sezonowe składniki w naszej kuchni</h3>
+<p class="blog-card__desc">Dlaczego stawiamy na lokalnych dostawców i jak wpływa to na smak naszych dań.</p>
+</article>
+<article class="blog-card">
+<div class="blog-card__img placeholder"><img alt="Atmosfera eleganckiej sali restauracyjnej" class="site-image" decoding="async" loading="lazy" src="./assets/blog-atmosphere.jpg"/>
+
+</div>
+<div class="blog-card__meta">
+<span>15.02.2026</span>
+<span class="blog-card__dot"></span>
+<span>Wnętrza</span>
+</div>
+<h3 class="blog-card__title">Dlaczego atmosfera ma znaczenie?</h3>
+<p class="blog-card__desc">Światło, muzyka i detale wystroju — opowiadamy o tym, jak budujemy nastrój sali.</p>
+</article>
+</div>
+</div>
+</section>
+<!-- REZERWACJA -->
+<section class="reservation" id="rezerwacja">
+<div class="container">
+<div class="reservation__header">
+<span class="eyebrow">Rezerwacja online</span>
+<h2 class="section-title">Zarezerwuj stolik</h2>
+<p class="reservation__lead">Wybierz dzień, godzinę i stolik. Po wysłaniu formularza zapytanie trafi bezpośrednio na adres e-mail restauracji.</p>
+</div>
+<div class="reservation__grid">
+<div class="reservation__info">
+<h3 class="reservation__info-title">Twój stolik czeka</h3>
+<p class="reservation__info-text">Bez względu na to, czy planujesz romantyczną kolację, rodzinne świętowanie czy spotkanie biznesowe — pomożemy Ci wybrać odpowiednie miejsce i czas. Wypełnij formularz, a my zajmiemy się resztą.</p>
+<ul class="reservation__details">
+<li>
+<span class="reservation__details-label">Adres</span>
+<span class="reservation__details-value">ul. Kwiatowa 12, 00-001 Warszawa</span>
+</li>
+<li>
+<span class="reservation__details-label">Telefon</span>
+<span class="reservation__details-value">+48 22 555 12 34</span>
+</li>
+<li>
+<span class="reservation__details-label">E-mail</span>
+<span class="reservation__details-value">kontakt@restora.pl</span>
+</li>
+<li>
+<span class="reservation__details-label">Godziny otwarcia</span>
+<span class="reservation__details-value">Pon–Pt: 12:00–22:00, Sob–Niedz: 11:00–23:00</span>
+</li>
+</ul>
+</div>
+<div class="reservation__panel">
+<form class="reservation-form" id="reservationForm" novalidate="">
+<div class="form-row">
+<div class="form-group">
+<label for="res-name">Imię i nazwisko *</label>
+<input id="res-name" name="name" placeholder="np. Jan Kowalski" type="text"/>
+</div>
+<div class="form-group">
+<label for="res-phone">Telefon *</label>
+<input id="res-phone" name="phone" placeholder="np. 600 123 456" type="tel"/>
+</div>
+</div>
+<div class="form-row">
+<div class="form-group">
+<label for="res-email">E-mail</label>
+<input id="res-email" name="email" placeholder="np. jan@email.pl" type="email"/>
+</div>
+<div class="form-group">
+<label for="res-persons">Liczba osób *</label>
+<select id="res-persons" name="persons">
+<option value="1">1 osoba</option>
+<option selected="" value="2">2 osoby</option>
+<option value="3">3 osoby</option>
+<option value="4">4 osoby</option>
+<option value="5">5 osób</option>
+<option value="6">6 osób</option>
+<option value="7">7 osób</option>
+<option value="8">8 osób</option>
+</select>
+</div>
+</div>
+<div class="form-row">
+<div class="form-group">
+<label for="res-date">Data rezerwacji *</label>
+<input id="res-date" name="date" type="date"/>
+</div>
+<div class="form-group">
+<label for="res-time">Godzina rezerwacji *</label>
+<select id="res-time" name="time">
+<option value="">Wybierz godzinę</option>
+<option value="12:00">12:00</option>
+<option value="13:00">13:00</option>
+<option value="14:00">14:00</option>
+<option value="15:00">15:00</option>
+<option value="16:00">16:00</option>
+<option value="17:00">17:00</option>
+<option value="18:00">18:00</option>
+<option value="19:00">19:00</option>
+<option value="20:00">20:00</option>
+<option value="21:00">21:00</option>
+</select>
+</div>
+</div>
+<div class="form-group">
+<label for="res-notes">Dodatkowe uwagi</label>
+<textarea id="res-notes" name="notes" placeholder="np. stolik przy oknie, dieta wegetariańska..." rows="3"></textarea>
+</div>
+<div class="form-group">
+<span class="form-label">Wybierz stolik *</span>
+<p class="reservation-form__hint">Wybierz datę, godzinę i liczbę osób, aby zobaczyć dostępność stolików.</p>
+<div class="tables-grid" id="tablesGrid"></div>
+</div>
+<p class="form-error" hidden="" id="formError">Uzupełnij wszystkie wymagane pola i wybierz dostępny stolik.</p>
+<button class="btn btn--gold reservation-form__submit" type="submit">Zarezerwuj stolik</button>
+</form>
+<div class="reservation-success" hidden="" id="reservationSuccess">
+<div class="reservation-success__icon">✓</div>
+<h3>Dziękujemy! Twoja rezerwacja została przyjęta.</h3>
+<ul class="reservation-success__summary" id="reservationSummary"></ul>
+<button class="btn btn--outline-dark" id="newReservationBtn" type="button">Nowa rezerwacja</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- FOOTER -->
+<footer class="footer">
+<div class="container footer__inner">
+<div class="footer__col footer__col--brand">
+<span class="logo logo--light">Restora</span>
+<p class="footer__desc">Restauracja premium tworząca autorskie dania z sezonowych składników w eleganckiej, kameralnej atmosferze.</p>
+<div class="footer__social">
+<a aria-label="Facebook" class="social-icon" href="https://facebook.com/restora" rel="noopener" target="_blank">
+<svg fill="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 2.04c-5.5 0-10 4.49-10 10.02 0 5 3.66 9.15 8.44 9.9v-7h-2.54v-2.9h2.54V9.85c0-2.51 1.49-3.89 3.78-3.89 1.09 0 2.23.19 2.23.19v2.47h-1.26c-1.24 0-1.63.77-1.63 1.56v1.88h2.78l-.45 2.9h-2.33v7a10 10 0 008.44-9.9c0-5.53-4.5-10.02-10-10.02z"></path>
+</svg>
+</a>
+<a aria-label="Instagram" class="social-icon" href="https://instagram.com/restora" rel="noopener" target="_blank">
+<svg fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2zm0 1.5A4.25 4.25 0 0 0 3.5 7.75v8.5a4.25 4.25 0 0 0 4.25 4.25h8.5a4.25 4.25 0 0 0 4.25-4.25v-8.5a4.25 4.25 0 0 0-4.25-4.25h-8.5zm4.25 3.25a5.25 5.25 0 1 1 0 10.5 5.25 5.25 0 0 1 0-10.5zm0 1.5a3.75 3.75 0 1 0 0 7.5 3.75 3.75 0 0 0 0-7.5zm5.38-1.88a1.13 1.13 0 1 1 0 2.26 1.13 1.13 0 0 1 0-2.26z"/>
+</svg>
+</a>
+<a aria-label="TikTok" class="social-icon" href="https://tiktok.com/@restora" rel="noopener" target="_blank">
+<svg fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"></path>
+</svg>
+</a>
+</div>
+</div>
+<div class="footer__col">
+<h4 class="footer__title">Menu strony</h4>
+<ul class="footer__list">
+<li><a href="#start">Start</a></li>
+<li><a href="#o-nas">O nas</a></li>
+<li><a href="#menu">Menu</a></li>
+<li><a href="#opinie">Opinie</a></li>
+<li><a href="#blog">Blog</a></li>
+<li><a href="#rezerwacja">Rezerwacja</a></li>
+</ul>
+</div>
+<div class="footer__col">
+<h4 class="footer__title">Godziny otwarcia</h4>
+<ul class="footer__list">
+<li><span>Poniedziałek – Piątek</span><span>12:00 – 22:00</span></li>
+<li><span>Sobota – Niedziela</span><span>11:00 – 23:00</span></li>
+<li><span>Święta</span><span>Godziny mogą się różnić</span></li>
+</ul>
+</div>
+<div class="footer__col">
+<h4 class="footer__title">Kontakt</h4>
+<ul class="footer__list">
+<li>ul. Kwiatowa 12<br/>00-001 Warszawa</li>
+<li>+48 22 555 12 34</li>
+<li>kontakt@restora.pl</li>
+</ul>
+</div>
+</div>
+<div class="footer__bottom">
+<div class="container footer__bottom-inner">
+<p>© 2026 Restora. Wszelkie prawa zastrzeżone. Created by pssyho</p>
+</div>
+</div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
